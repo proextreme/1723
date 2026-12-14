@@ -42,15 +42,9 @@
             </nav>
 
             <div>
-                @if ($instagram)
-                    <a href="{{ $instagram->url }}" target="_blank" rel="noopener">Instagram</a>
-                @endif
-                @if ($email)
-                    <a href="{{ $email->url }}">Email</a>
-                @endif
-                @if ($mediaKitUrl)
-                    <a href="{{ $mediaKitUrl }}" target="_blank" rel="noopener">Media Kit</a>
-                @endif
+                <a href="{{ $instagram?->url ?? 'https://www.instagram.com/' }}" target="_blank" rel="noopener">Instagram</a>
+                <a href="{{ $email?->url ?? route('submit') }}">Email</a>
+                <a href="{{ $mediaKitUrl ?? route('partnerships') }}" @if ($mediaKitUrl) target="_blank" rel="noopener" @endif>Media Kit</a>
             </div>
 
             <nav aria-label="Legal">

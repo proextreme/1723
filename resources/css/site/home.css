@@ -590,6 +590,7 @@ section.beseen h2 span {
         line-height: 0.95;
         letter-spacing: -0.03em;
         max-width: 335px;
+        text-transform: none;
     }
 
     .print__body {
@@ -663,7 +664,8 @@ section.beseen h2 span {
 
     .newsletter__closing {
         margin-top: 44px;
-        font-size: 5vw;
+        margin-inline: calc(-1 * var(--gutter));
+        font-size: 5.6vw;
         line-height: 0.9;
         letter-spacing: -0.03em;
         text-wrap: balance;

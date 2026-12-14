@@ -66,6 +66,8 @@ function initSliders() {
 
         const updateArrows = () => {
             const maxScroll = viewport.scrollWidth - viewport.clientWidth - 1;
+            // nothing to scroll (all slides fit): the arrows are pointless, hide them
+            prev.hidden = next.hidden = maxScroll <= 0;
             prev.disabled = viewport.scrollLeft <= 0;
             next.disabled = maxScroll <= 0 || viewport.scrollLeft >= maxScroll;
         };

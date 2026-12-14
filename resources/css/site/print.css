@@ -1,0 +1,352 @@
+/* ---------------------------------------------------------------------------
+ * Print Editions. Phone layout = Figma "1723 mob" (375); desktop (>=768) =
+ * Figma "1725" (1920), as vw so it scales with the frame.
+ * ------------------------------------------------------------------------- */
+
+.print-page {
+    background: var(--color-ink);
+    color: var(--color-paper);
+}
+
+/* outlined buttons: light on the black block, dark on the white block */
+.btn--outline {
+    background: transparent;
+    color: var(--color-paper);
+    border: 1px solid var(--color-paper);
+}
+
+/* ---- intro ---- */
+
+.print-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    padding: 81px var(--gutter) 65px;
+}
+
+.print-intro__head {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.print-intro__title {
+    max-width: 5.2em;
+    font-family: var(--font-display);
+    font-size: 18.13vw;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+}
+
+.print-intro__lead {
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+}
+
+.print-intro__body {
+    font-size: 13px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+/* ---- current issue ---- */
+
+.print-current {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0 var(--gutter) 42px;
+}
+
+.print-current__cover,
+.issue__cover {
+    position: relative;
+}
+
+.print-current__cover img,
+.issue__cover img,
+.print-current__cover .media__fallback,
+.issue__cover .media__fallback {
+    position: absolute;
+    inset: 0;
+}
+
+.print-current__cover {
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #161616;
+}
+
+.print-current__cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.print-current__heading {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    line-height: 1;
+}
+
+.print-current__eyebrow {
+    font-size: 18px;
+    color: var(--color-muted);
+}
+
+.print-current__title {
+    font-family: var(--font-display);
+    font-size: 33px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.print-current__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.print-current__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.print-current__note {
+    max-width: 157px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--color-muted);
+}
+
+/* ---- selected issues ---- */
+
+.print-issues {
+    padding: 42px var(--gutter);
+    background: var(--color-paper);
+    color: var(--color-ink);
+}
+
+.print-issues__title {
+    text-align: center;
+    font-size: 8.8vw;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.print-issues__slider {
+    margin-top: 24px;
+}
+
+.print-issues .slider__track {
+    gap: 0;
+}
+
+.issue {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.issue__cover {
+    display: block;
+    width: 83%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #ededed;
+}
+
+.issue__cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.issue__label {
+    font-size: 18px;
+    line-height: 0.85;
+    text-align: center;
+}
+
+.issue__button {
+    width: 100%;
+}
+
+/* arrows sit on the cover, not on the label/button below it */
+.print-issues .slider__arrow {
+    top: 189px;
+}
+
+@media (min-width: 768px) {
+    .print-intro {
+        justify-content: flex-end;
+        gap: 6.25vw;
+        height: 43.33vw;
+        padding: 0 5.16vw 1.56vw;
+    }
+
+    .print-intro__head {
+        gap: 3.65vw;
+        width: 69.95vw;
+    }
+
+    .print-intro__title {
+        max-width: none;
+        font-size: clamp(3rem, 9.11vw, 10.9375rem);
+        line-height: 0.85;
+    }
+
+    .print-intro__lead {
+        font-size: clamp(1.75rem, 4.95vw, 5.9375rem);
+        font-weight: 400;
+        line-height: 1;
+        text-transform: none;
+        max-width: 56ch;
+    }
+
+    .print-intro__body {
+        width: 82.55vw;
+        font-size: clamp(1rem, 1.56vw, 1.875rem);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.03em;
+    }
+
+    .print-current {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 5.16vw;
+        padding: 4.69vw 0 6.61vw;
+    }
+
+    .print-current__cover {
+        flex: 0 0 40.2vw;
+        aspect-ratio: 772 / 1006;
+    }
+
+    .print-current__copy {
+        display: flex;
+        flex: 0 0 44.3vw;
+        flex-direction: column;
+        gap: 5.21vw;
+    }
+
+    .print-current__heading {
+        gap: 1.56vw;
+        width: 41.72vw;
+    }
+
+    .print-current__eyebrow {
+        font-size: clamp(1.25rem, 2.5vw, 3rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+    }
+
+    .print-current__title {
+        text-transform: none;
+        font-size: clamp(2rem, 4.95vw, 5.9375rem);
+        letter-spacing: -0.03em;
+    }
+
+    .print-current__title span {
+        display: block;
+    }
+
+    .print-current__brand {
+        text-transform: uppercase;
+    }
+
+    .print-current__actions {
+        align-items: flex-start;
+        gap: 1.56vw;
+        margin-top: 0;
+    }
+
+    .print-current__buttons {
+        flex-direction: row;
+        gap: 1.2vw;
+    }
+
+    .print-current__buttons .btn {
+        flex: 0 0 21.56vw;
+        width: 21.56vw;
+    }
+
+    .print-current__note {
+        max-width: none;
+        text-align: left;
+        font-size: clamp(0.875rem, 1.25vw, 1.5rem);
+        line-height: 0.85;
+        letter-spacing: -0.04em;
+    }
+
+    .print-issues {
+        padding: 4.69vw 20px;
+    }
+
+    .print-issues__title {
+        padding-left: 80px;
+        text-align: left;
+        font-size: clamp(2rem, 8.07vw, 9.6875rem);
+        line-height: 0.9;
+        letter-spacing: -0.04em;
+    }
+
+    .print-issues__slider {
+        width: 89.69vw;
+        margin: 3.13vw auto 0;
+    }
+
+    .print-issues .slider__track {
+        gap: 3.3vw;
+    }
+
+    .print-issues .slider__slide {
+        flex-basis: calc((100% - 3 * 3.3vw) / 4);
+        align-items: stretch;
+        gap: 1.56vw;
+    }
+
+    .issue__cover {
+        width: 100%;
+        aspect-ratio: 383 / 510;
+    }
+
+    .issue__label {
+        font-size: clamp(1rem, 1.25vw, 1.5rem);
+        text-align: left;
+        letter-spacing: -0.04em;
+    }
+
+    .issue__button {
+        width: 100%;
+    }
+
+    .btn--outline-dark {
+        background: transparent;
+        color: var(--color-ink);
+        border: 1px solid var(--color-ink);
+    }
+
+    .print-issues .slider__arrow {
+        top: 33%;
+    }
+}

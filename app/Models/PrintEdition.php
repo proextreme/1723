@@ -48,6 +48,18 @@ class PrintEdition extends Model
             ->where('locale', config('app.fallback_locale'));
     }
 
+    /**
+     * "No.152 2025" — the issue number and release year shown under a cover.
+     */
+    public function issueLabel(): string
+    {
+        if ($this->issue_number === null) {
+            return $this->release_date?->format('Y') ?? '';
+        }
+
+        return trim('No.'.$this->issue_number.' '.$this->release_date?->format('Y'));
+    }
+
     public function coverMedia(): BelongsTo
     {
         return $this->belongsTo(Media::class, 'cover_media_id');

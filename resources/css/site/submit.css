@@ -1,0 +1,285 @@
+/* ---------------------------------------------------------------------------
+ * Submit Your Work. Phone layout = Figma "1723 SUBMIT mob" (375); desktop
+ * (>=768) = Figma "SUBMIT" (1920), expressed in vw so it scales with the
+ * frame. Header is the shared transparent one, sitting on the hero photo.
+ * ------------------------------------------------------------------------- */
+
+.submit-page {
+    background: var(--color-paper);
+    color: var(--color-ink);
+}
+
+/* ---- hero ---- */
+
+.submit-hero {
+    position: relative;
+    height: 286px;
+    overflow: hidden;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.submit-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.submit-hero__img {
+    position: absolute;
+    top: 0;
+    left: -11px;
+    width: 412px;
+    max-width: none;
+    height: auto;
+}
+
+.submit-hero__title,
+.submit-hero__tag {
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    margin: 0;
+}
+
+.submit-hero__title {
+    top: 48px;
+    font-size: 50px;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+}
+
+.submit-hero__title span {
+    display: block;
+}
+
+.submit-hero__tag {
+    top: 253px;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.submit-hero__tag span {
+    margin-left: 0.5em;
+}
+
+/* ---- intro statement ---- */
+
+.submit-intro {
+    padding: 42px var(--gutter) 0;
+}
+
+.submit-intro__text {
+    font-size: 30px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+/* ---- the two routes ---- */
+
+.submit-routes {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.submit-route {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.submit-route + .submit-route {
+    margin-top: 40px;
+}
+
+.submit-route--advertorial .submit-route__text {
+    margin-right: 34px;
+}
+
+.submit-route__visual {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: var(--color-ink);
+}
+
+.submit-route__visual img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+
+.submit-route__title {
+    position: absolute;
+    left: var(--gutter);
+    right: var(--gutter);
+    bottom: 14px;
+    font-size: 11.73vw;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: capitalize;
+    color: var(--color-paper);
+}
+
+.submit-route__text {
+    margin: 0 var(--gutter);
+    font-size: 13px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.submit-route__button {
+    margin: 0 var(--gutter);
+    background: var(--color-ink);
+    color: var(--color-paper);
+}
+
+.submit-route__note {
+    margin: 0 var(--gutter);
+    text-align: center;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--color-muted);
+}
+
+@media (min-width: 768px) {
+    .submit-page {
+        background: var(--color-ink);
+    }
+
+    .submit-hero {
+        height: 51.51vw;
+    }
+
+    .submit-hero::after {
+        background: rgba(0, 0, 0, 0.23);
+    }
+
+    .submit-hero__img {
+        top: -18.13vw;
+        left: 0;
+        width: 100%;
+    }
+
+    .submit-hero__title {
+        top: 25.47vw;
+        font-family: var(--font-display);
+        font-size: clamp(3rem, 9.11vw, 10.9375rem);
+        line-height: 0.85;
+    }
+
+    .submit-hero__title span {
+        display: inline;
+    }
+
+    .submit-hero__tag {
+        top: 43.28vw;
+        font-size: clamp(1.25rem, 2.97vw, 3.5625rem);
+        line-height: 0.85;
+    }
+
+    .submit-hero__tag span {
+        margin-left: 0.55em;
+    }
+
+    .submit-intro {
+        padding: 5.73vw 20px;
+        background: var(--color-paper);
+    }
+
+    .submit-intro__text {
+        max-width: 84.64vw;
+        font-size: clamp(1.5rem, 4.17vw, 5rem);
+        color: #1e1e1e;
+    }
+
+    .submit-routes {
+        display: grid;
+        grid-template-columns: 41vw 43.6vw;
+        column-gap: 8.44vw;
+        align-content: start;
+        min-height: 84.84vw;
+        padding: 2.29vw 5.21vw 0;
+        color: var(--color-paper);
+        background: var(--color-ink) url('/images/submit/placement-bg.jpg') center / cover no-repeat;
+    }
+
+    .submit-route {
+        position: relative;
+        z-index: 1;
+        gap: 0;
+        min-height: 44.95vw;
+        margin-top: 0;
+    }
+
+    .submit-route__visual {
+        display: contents;
+    }
+
+    .submit-route__visual img {
+        display: none;
+    }
+
+    .submit-route__title {
+        position: static;
+        max-width: 37.7vw;
+        font-size: clamp(2rem, 4.95vw, 5.9375rem);
+        line-height: 1;
+        letter-spacing: -0.03em;
+    }
+
+    .submit-route__text {
+        margin: 1.3vw 0 0;
+        max-width: 41.3vw;
+        font-size: clamp(1rem, 1.77vw, 2.125rem);
+        font-weight: 500;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        text-transform: none;
+        color: var(--color-paper);
+    }
+
+    .submit-route--advertorial .submit-route__text {
+        max-width: 38.8vw;
+        margin-right: 0;
+    }
+
+    .submit-route + .submit-route {
+        margin-top: 0;
+    }
+
+    .submit-route__button {
+        width: 38.54vw;
+        max-width: 100%;
+        margin: auto 0 0;
+        background: var(--color-paper);
+        color: var(--color-ink);
+    }
+
+    .submit-route--advertorial {
+        position: static;
+    }
+
+    .submit-route--advertorial .submit-route__note {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 1.4vw;
+        margin: 0;
+        font-size: clamp(0.75rem, 0.94vw, 1.125rem);
+        letter-spacing: -0.04em;
+        color: var(--color-paper);
+    }
+}

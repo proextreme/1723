@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LegalPageController;
+use App\Http\Controllers\PrintController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', HomeController::class)->name('home');
@@ -9,8 +10,8 @@ Route::get('/', HomeController::class)->name('home');
 // Public sections — full pages land in a later slice; the routes exist now so
 // navigation and the footer resolve.
 Route::view('/fashion', 'placeholder', ['heading' => 'Fashion'])->name('fashion');
-Route::view('/print', 'placeholder', ['heading' => 'Print'])->name('print');
-Route::view('/submit', 'placeholder', ['heading' => 'Submit'])->name('submit');
+Route::get('/print', PrintController::class)->name('print');
+Route::view('/submit', 'submit')->name('submit');
 Route::view('/partnerships', 'placeholder', ['heading' => 'Partnerships'])->name('partnerships');
 
 Route::get('/privacy-policy', LegalPageController::class)->defaults('slug', 'privacy-policy')->name('legal.privacy');

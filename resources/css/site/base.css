@@ -160,6 +160,7 @@ input {
     color: var(--color-muted);
 }
 
+/* Desktop sizes: Figma 1920 frame (155 / 95 / 43px), as vw with the design size as the cap. */
 @media (min-width: 768px) {
     .t-display {
         font-size: clamp(3rem, 13vw, 15.625rem);
@@ -169,19 +170,22 @@ input {
         font-size: clamp(1.75rem, 8vw, 4.75rem);
     }
 
-    .t-section {
-        font-size: clamp(2rem, 6.2vw, 9.6875rem);
-    }
-
+    .t-section,
     .t-headline {
-        font-size: clamp(2.5rem, 9vw, 11rem);
+        font-size: clamp(2rem, 8.07vw, 9.6875rem);
+        line-height: 0.9;
+        letter-spacing: -0.04em;
     }
 
     .t-lead {
-        font-size: clamp(2rem, 4.4vw, 5.9375rem);
+        font-size: clamp(2rem, 4.95vw, 5.9375rem);
+        line-height: 1;
+        letter-spacing: -0.03em;
     }
 
     .t-standfirst {
-        font-size: clamp(1.25rem, 2.4vw, 2.6875rem);
+        font-size: clamp(1.25rem, 2.24vw, 2.6875rem);
+        line-height: 1.2;
+        letter-spacing: -0.04em;
     }
 }

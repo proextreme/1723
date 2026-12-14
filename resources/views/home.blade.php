@@ -183,6 +183,10 @@
         @enderror
 
         <p class="newsletter__access">A closer circle. More access.</p>
-        <p class="newsletter__closing">{{ $home->text('newsletter_tagline') }}</p>
+        <p class="newsletter__closing">
+            @foreach (preg_split('/(?<=[.!?])\s+/', trim($home->text('newsletter_tagline')), -1, PREG_SPLIT_NO_EMPTY) as $phrase)
+                <span>{{ rtrim($phrase, '.') }}</span>
+            @endforeach
+        </p>
     </section>
 </x-layout>

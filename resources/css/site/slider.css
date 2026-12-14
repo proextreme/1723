@@ -93,7 +93,7 @@
 
 @media (min-width: 768px) {
     .slider {
-        margin-inline: 54px;
+        margin-inline: 0;
     }
 
     .slider__slide {
@@ -101,11 +101,11 @@
     }
 
     .slider__arrow--prev {
-        left: -54px;
+        left: 16px;
     }
 
     .slider__arrow--next {
-        right: -54px;
+        right: 16px;
     }
 }
 

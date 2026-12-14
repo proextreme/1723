@@ -5,7 +5,17 @@
  * 1137px column, section heads 24px.
  * ------------------------------------------------------------------------- */
 
+/* Inter is used on the legal pages only (self-hosted variable font, latin subset). */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('/fonts/inter/inter-latin-wght-normal.woff2') format('woff2');
+}
+
 .legal {
+    font-family: 'Inter', var(--font-sans);
     padding-top: 85px;
     padding-bottom: 28px;
 }

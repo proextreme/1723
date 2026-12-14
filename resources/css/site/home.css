@@ -82,6 +82,10 @@
     text-align: center;
 }
 
+.hero__title {
+    font-family: var(--font-display);
+}
+
 .hero__subtitle {
     margin-top: 0;
 }
@@ -133,8 +137,12 @@
         padding-top: 20px;
     }
 
+    .hero__subtitle {
+        font-size: clamp(1.75rem, 4.96vw, 6rem);
+    }
+
     .hero__tagline {
-        font-size: 32px;
+        font-size: clamp(1.5rem, 1.98vw, 2.375rem);
     }
 
     .hero__ctas {
@@ -143,7 +151,7 @@
     }
 
     .hero__ctas .btn {
-        width: 360px;
+        width: clamp(260px, 26.67vw, 512px);
     }
 }
 
@@ -324,6 +332,10 @@ a.covers__tile:hover img {
     position: relative;
 }
 
+.beseen__title {
+    font-family: var(--font-display);
+}
+
 /* the heading's accent half (after the "|" in the setting) is indented on desktop */
 section.beseen h2 span {
     padding-left: 40px;
@@ -406,7 +418,7 @@ section.beseen h2 span {
     flex-shrink: 0;
     padding: 0 32px;
     font-weight: 700;
-    text-transform: none;
+    text-transform: uppercase;
     letter-spacing: -0.03em;
     background: var(--color-ink);
     color: var(--color-paper);
@@ -451,13 +463,21 @@ section.beseen h2 span {
 }
 
 @media (min-width: 768px) {
+    .newsletter h2 {
+        font-size: clamp(2rem, 7.92vw, 9.5rem);
+    }
+
     .newsletter__body {
-        font-size: 38px;
+        max-width: 100%;
+        font-size: clamp(1.5rem, 2.5vw, 3rem);
+        line-height: 1;
+        color: var(--color-ink);
     }
 
     .newsletter__closing {
-        font-size: 44px;
+        font-size: clamp(1.5rem, 2.6vw, 3.125rem);
         max-width: 100%;
+        letter-spacing: -0.05em;
     }
 }
 

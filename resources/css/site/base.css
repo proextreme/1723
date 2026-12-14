@@ -2,6 +2,23 @@
  * Reset + globals + the shared type scale.
  * ------------------------------------------------------------------------- */
 
+/* Self-hosted variable fonts (latin subset): Inter everywhere, Archivo for display titles. */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('/fonts/inter/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('/fonts/archivo/archivo-latin-wght-normal.woff2') format('woff2');
+}
+
 *,
 *::before,
 *::after {

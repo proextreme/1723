@@ -15,8 +15,11 @@
     --color-muted: #888888;
 
     --font-sans:
-        'Helvetica Neue', 'Helvetica', 'Arial', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+        'Inter', 'Helvetica Neue', 'Helvetica', 'Arial', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
         'Segoe UI Emoji';
+
+    /* Display face for the hero title and the "Be Seen" heading. */
+    --font-display: 'Archivo', 'Inter', 'Helvetica Neue', 'Arial', sans-serif;
 
     /* One breakpoint for the whole public site. */
     --bp-md: 768px;

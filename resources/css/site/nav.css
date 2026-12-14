@@ -117,7 +117,7 @@
     }
 
     .site-header__logo svg {
-        height: 52px;
+        height: clamp(40px, 3.18vw, 61px);
     }
 
     .nav {

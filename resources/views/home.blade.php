@@ -8,7 +8,7 @@
 
         <div class="hero__inner">
             <div class="hero__headline">
-                <p class="t-display">17:23 MAG</p>
+                <p class="hero__title t-display">17:23 MAG</p>
                 <p class="hero__subtitle t-statement">An Independent Fashion &amp; Art Magazine</p>
             </div>
 
@@ -145,7 +145,7 @@
         @endif
         @php($beseenHeading = $home->text('beseen_heading'))
         <div class="beseen__inner">
-            <h2 class="t-headline">
+            <h2 class="beseen__title t-headline">
                 @if (str_contains($beseenHeading, '|'))
                     {{ trim(\Illuminate\Support\Str::before($beseenHeading, '|')) }} <span>{{ trim(\Illuminate\Support\Str::after($beseenHeading, '|')) }}</span>
                 @else

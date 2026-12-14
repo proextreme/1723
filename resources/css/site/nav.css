@@ -10,8 +10,9 @@
     color: var(--color-paper);
 }
 
+/* Pages without a dark hero (legal text): solid black bar, as in the Figma frames. */
 .site-header--dark {
-    color: var(--color-ink);
+    background: var(--color-ink);
 }
 
 .site-header__bar {
@@ -109,6 +110,10 @@
 @media (min-width: 768px) {
     .site-header__bar {
         padding: 20px var(--gutter-md);
+    }
+
+    .site-header--dark .site-header__bar {
+        min-height: 100px;
     }
 
     .site-header__logo svg {

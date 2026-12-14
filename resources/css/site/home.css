@@ -84,10 +84,16 @@
 
 .hero__title {
     font-family: var(--font-display);
+    font-size: 18.13vw;
+    line-height: 0.9;
+    white-space: nowrap;
 }
 
 .hero__subtitle {
     margin-top: 0;
+    font-size: min(4.27vw, 16px);
+    line-height: 1;
+    text-transform: uppercase;
 }
 
 .hero__footer {
@@ -98,7 +104,7 @@
 
 .hero__tagline {
     font-size: 16px;
-    line-height: 0.95;
+    line-height: 0.85;
     letter-spacing: -0.04em;
 }
 
@@ -137,8 +143,15 @@
         padding-top: 20px;
     }
 
+    .hero__title {
+        font-size: clamp(3rem, 13vw, 15.625rem);
+        line-height: 0.9;
+    }
+
     .hero__subtitle {
         font-size: clamp(1.75rem, 4.96vw, 6rem);
+        line-height: 0.92;
+        text-transform: none;
     }
 
     .hero__tagline {
@@ -161,7 +174,7 @@
 
 @media (max-width: 767px) {
     section.section.statement {
-        padding: 70px var(--gutter) 50px;
+        padding: 42px var(--gutter);
     }
 }
 
@@ -478,6 +491,182 @@ section.beseen h2 span {
         font-size: clamp(1.5rem, 2.6vw, 3.125rem);
         max-width: 100%;
         letter-spacing: -0.05em;
+    }
+}
+
+/* =========================================================================
+ * Phone layout — Figma "1723 mob" (375). Sizes are in vw so they track the
+ * 375 frame; spacing is fixed px as in the design.
+ * ===================================================================== */
+
+@media (max-width: 767px) {
+    .hero {
+        min-height: 684px;
+    }
+
+    .hero__inner {
+        padding: 190px var(--gutter) 42px;
+    }
+
+    /* photo block: 421 x 535 at (-25, 35) in the frame */
+    .hero__img {
+        left: -25px;
+        top: 35px;
+        width: 112.27%;
+        height: 535px;
+        transform: none;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    .hero__footer {
+        gap: 6px;
+    }
+
+    .statement__heading {
+        max-width: 280px;
+    }
+
+    .hero__subtitle {
+        letter-spacing: -0.04em;
+    }
+
+    /* section rhythm: 42px top/bottom, 24px between blocks */
+    section.section {
+        padding: 42px var(--gutter);
+    }
+
+    .t-section,
+    .t-headline {
+        font-size: 8.8vw;
+        line-height: 0.95;
+        letter-spacing: -0.03em;
+    }
+
+    .t-standfirst {
+        font-size: 3.47vw;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+    }
+
+    .section__cta {
+        margin-top: 24px;
+    }
+
+    .statement__body {
+        margin-top: 24px;
+        text-transform: none;
+    }
+
+    .statement__grid {
+        margin-top: 24px;
+    }
+
+    .statement__tile {
+        aspect-ratio: 188 / 248;
+    }
+
+    .covers__body,
+    .covers__slider {
+        margin-top: 24px;
+    }
+
+    .covers__tile {
+        width: 83%;
+        aspect-ratio: 284 / 379;
+    }
+
+    .print__figure {
+        margin-top: 24px;
+        aspect-ratio: 1583 / 1171;
+    }
+
+    .print__copy {
+        margin-top: 24px;
+    }
+
+    .print__quote {
+        font-size: 5.33vw;
+        line-height: 0.95;
+        letter-spacing: -0.03em;
+        max-width: 335px;
+    }
+
+    .print__body {
+        margin-top: 24px;
+    }
+
+    .beseen {
+        display: flex;
+        min-height: 392px;
+        padding: 0 var(--gutter);
+        align-items: center;
+        justify-content: center;
+    }
+
+    .beseen__inner {
+        width: 100%;
+    }
+
+    section.beseen .beseen__title {
+        font-size: 8.27vw;
+        line-height: 0.9;
+        letter-spacing: -0.03em;
+    }
+
+    .beseen__cta {
+        margin-top: 15px;
+    }
+
+    section.newsletter {
+        padding: 30px var(--gutter) 20px;
+    }
+
+    section.newsletter h2 {
+        margin-inline: calc(-1 * var(--gutter));
+        white-space: nowrap;
+    }
+
+    .newsletter__body {
+        margin-top: 24px;
+        font-size: 3.73vw;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+    }
+
+    .newsletter__form {
+        gap: 5px;
+        margin-top: 44px;
+    }
+
+    .newsletter__input,
+    .newsletter__submit {
+        height: 44px;
+        flex: 0 0 auto;
+    }
+
+    .newsletter__input {
+        font-size: 13px;
+        font-weight: 500;
+        padding: 0 10px;
+    }
+
+    .newsletter__submit {
+        font-size: 15px;
+    }
+
+    .newsletter__access {
+        margin-top: 6px;
+        font-size: 10px;
+        letter-spacing: -0.03em;
+    }
+
+    .newsletter__closing {
+        margin-top: 44px;
+        font-size: 5vw;
+        line-height: 0.9;
+        letter-spacing: -0.03em;
+        text-wrap: balance;
     }
 }
 

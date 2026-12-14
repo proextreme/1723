@@ -34,24 +34,18 @@
     </div>
 
     <div id="nav-drawer" class="nav-drawer" data-nav-drawer hidden>
-        <div class="nav-drawer__top">
-            <x-logo />
-            <button type="button" data-nav-toggle="close" aria-label="Close menu">
+        <div class="nav-drawer__panel">
+            <button type="button" class="nav-drawer__close" data-nav-toggle="close" aria-label="Close menu">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M1 1l18 18M19 1L1 19" stroke="currentColor" stroke-width="1.5"/>
                 </svg>
             </button>
-        </div>
 
-        <nav class="nav-drawer__list" aria-label="Primary">
-            @foreach ($nav as $item)
-                <a href="{{ route($item['route']) }}">{{ $item['label'] }}</a>
-            @endforeach
-        </nav>
-
-        <div class="nav-drawer__ctas">
-            <x-cta-button :href="route('submit')" class="btn--block">Submit Your Work</x-cta-button>
-            <x-cta-button :href="route('partnerships')" class="btn--block">Explore Partnerships</x-cta-button>
+            <nav class="nav-drawer__list" aria-label="Primary">
+                @foreach ($nav as $item)
+                    <a href="{{ route($item['route']) }}">{{ $item['label'] }}</a>
+                @endforeach
+            </nav>
         </div>
     </div>
 </header>

@@ -26,7 +26,7 @@ function initNavDrawer() {
     });
 
     drawer.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
+        if (event.target === drawer || event.target.closest('a')) {
             setOpen(false);
         }
     });

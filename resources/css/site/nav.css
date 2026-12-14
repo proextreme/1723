@@ -59,52 +59,47 @@
     line-height: 0;
 }
 
-/* ---- full-screen drawer ---- */
+/* ---- phone drawer: translucent panel over the right side of the page (Figma "Menu") ---- */
 
 .nav-drawer {
     position: fixed;
     inset: 0;
     z-index: 50;
-    display: flex;
-    flex-direction: column;
-    padding: 20px var(--gutter) 112px;
+}
+
+.nav-drawer__panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 65%;
+    padding: 20px var(--gutter) 40px 35px;
     overflow-y: auto;
-    background: var(--color-ink);
+    background: rgba(4, 4, 4, 0.85);
     color: var(--color-paper);
 }
 
-.nav-drawer__top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.nav-drawer__top svg {
-    height: 16px;
-    width: auto;
+.nav-drawer__close {
+    position: absolute;
+    top: 20px;
+    right: var(--gutter);
+    line-height: 0;
 }
 
 .nav-drawer__list {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
-    gap: 32px;
-    margin-top: 64px;
+    align-items: flex-start;
+    gap: 31px;
+    margin-top: 80px;
 }
 
 .nav-drawer__list a {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 500;
+    line-height: 1;
     text-transform: capitalize;
     letter-spacing: -0.02em;
-}
-
-.nav-drawer__ctas {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-top: auto;
-    padding-top: 40px;
 }
 
 @media (min-width: 768px) {

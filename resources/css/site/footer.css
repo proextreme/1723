@@ -72,6 +72,56 @@
     color: var(--color-muted);
 }
 
+/* Phone layout — Figma "1723 mob": three link columns in one row. */
+@media (max-width: 767px) {
+    .site-footer {
+        padding: 20px var(--gutter);
+    }
+
+    .site-footer__inner {
+        gap: 50px;
+    }
+
+    .site-footer__brand {
+        gap: 15px;
+    }
+
+    .site-footer__mark {
+        height: auto;
+        aspect-ratio: 343 / 78;
+    }
+
+    .site-footer__tagline {
+        font-size: 16px;
+        line-height: 1;
+    }
+
+    .site-footer__cols {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        font-size: 13px;
+        line-height: 0.85;
+        letter-spacing: -0.04em;
+    }
+
+    .site-footer__cols nav,
+    .site-footer__cols div {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 15px;
+    }
+
+    .site-footer__copy {
+        margin-top: -25px;
+        text-align: center;
+        font-size: 10px;
+        font-weight: 400;
+        line-height: 1.1;
+    }
+}
+
 @media (min-width: 768px) {
     .site-footer {
         padding: 80px 40px 24px;

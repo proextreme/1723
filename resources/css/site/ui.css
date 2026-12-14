@@ -8,9 +8,9 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 55px;
+    height: 44px;
     padding: 0 24px;
-    font-size: 20px;
+    font-size: 15px;
     font-weight: 700;
     text-transform: none;
     letter-spacing: -0.04em;
@@ -26,6 +26,13 @@
 
 .btn:focus-visible {
     outline-offset: -4px;
+}
+
+@media (min-width: 768px) {
+    .btn {
+        height: 55px;
+        font-size: 20px;
+    }
 }
 
 /* black button, used on the light sections */

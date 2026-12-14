@@ -25,6 +25,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             SiteLinkSeeder::class,
             SettingSeeder::class,
+            LegalPageSeeder::class,
         ]);
 
         if (! app()->environment('local', 'testing')) {

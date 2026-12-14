@@ -1,0 +1,165 @@
+These Terms & Conditions (“Terms”) govern your access to and use of the 17:23 MAG website and the content, features, materials, and services made available through it.
+Please read these Terms carefully before using the Website. By accessing, browsing, or using the Website, you agree to these Terms. If you do not agree with these Terms, you should not use the Website.
+You should also review our Privacy Policy and Cookie Policy, which explain how we collect and process Personal Information and use cookies and similar technologies.
+# 1. About These Terms
+For purposes of these Terms:
+“17:23 MAG,” “17:23,” “we,” “us,” or “our” means 17:23 MAG and, where applicable, the person or legal entity responsible for operating the Website.
+“Website” means the 17:23 MAG website and the pages, features, materials, and services operated or controlled by 17:23 MAG through that website.
+“Content” means all editorial and other material made available on or through the Website, including articles, text, photographs, images, magazine covers, graphics, illustrations, artwork, designs, layouts, typography, logos, trademarks, video, audio, interviews, editorial concepts, downloadable materials, data, and other creative or digital material.
+“You” or “your” means any person accessing or using the Website.
+These Terms apply only to the Website and services operated or controlled by 17:23 MAG. Third-party websites, platforms, products, and services may be subject to their own terms and policies.
+We may introduce additional terms for particular services, submissions, competitions, promotions, commercial opportunities, or other activities. Where additional terms apply, they will form part of your agreement with us in relation to the relevant activity.
+We may update these Terms from time to time to reflect changes to the Website, our services, business practices, or applicable legal requirements. Updated Terms will be posted on the Website with a revised “Last Updated” date.
+Your continued use of the Website after updated Terms become effective constitutes acceptance of the revised Terms to the extent permitted by applicable law.
+# 2. Use of the Website
+You may access and use the Website for lawful, personal, and non-commercial purposes, unless we expressly authorize another use in writing.
+You may view Content through the Website and may retain reasonable copies for your own personal reference where permitted by applicable law.
+Except where expressly permitted by these Terms, by applicable law, or by our prior written permission, you may not reproduce, republish, distribute, sell, license, commercially exploit, publicly display, transmit, modify, adapt, translate, edit, crop, alter, create derivative works from, or otherwise use Content obtained from the Website.
+You agree not to use the Website:
+- in violation of any applicable law or regulation;
+- for any fraudulent, unlawful, deceptive, abusive, or malicious purpose;
+- in a manner that infringes or violates the intellectual property, privacy, publicity, confidentiality, or other rights of 17:23 MAG or any third party;
+- to impersonate 17:23 MAG or any other person or entity, or falsely represent an affiliation, endorsement, partnership, or relationship with 17:23 MAG;
+- to transmit spam, unsolicited commercial communications, malicious code, viruses, malware, or other harmful material;
+- to gain or attempt to gain unauthorized access to the Website, its servers, systems, databases, or related infrastructure;
+- to disrupt, damage, disable, overload, interfere with, or compromise the Website or its operation;
+- to circumvent security, access, copyright, technological, or other protective measures associated with the Website or Content; or
+- to assist, encourage, enable, or authorize another person to engage in any prohibited activity.
+We reserve the right to take reasonable technical or legal measures to prevent or respond to unauthorized use of the Website or Content.
+# 3. Automated Access, Scraping and Artificial Intelligence
+Except with our prior written permission, you may not use automated or manual methods to systematically copy, harvest, crawl, scrape, spider, mine, extract, collect, compile, aggregate, capture, download, store, reproduce, or republish Content from the Website.
+This restriction includes photographs, images, editorial text, articles, magazine covers, layouts, graphics, video, audio, metadata, data, software, and other materials available through the Website.
+Without our prior written permission, Content may not be collected, reproduced, extracted, or used for purposes related to:
+- data mining;
+- dataset creation or enrichment;
+- machine learning;
+- training, developing, testing, evaluating, fine-tuning, improving, or operating artificial intelligence systems;
+- large language models or foundation models;
+- generative artificial intelligence;
+- retrieval-augmented generation (RAG);
+- computer vision models;
+- synthetic media generation; or
+- any substantially similar automated technology or system.
+Nothing in these Terms prevents the ordinary indexing of publicly available pages by legitimate publicly accessible search engines for the limited purpose of displaying search results that link users back to the Website, provided that such activity does not involve creating a substitute for the Website or commercially exploiting our Content.
+We reserve all rights in our Content in relation to text and data mining, machine learning, artificial intelligence training, and similar uses to the fullest extent permitted by applicable law.
+# 4. Intellectual Property Rights
+Unless otherwise indicated, the Website and Content are owned by, licensed to, or used with permission by 17:23 MAG and are protected by applicable copyright, trademark, design, database, and other intellectual property laws.
+The name 17:23 MAG, its logos, branding, visual identity, magazine designs, and other proprietary identifiers may not be used without our prior written permission.
+Publication of Content on the Website does not transfer any intellectual property rights to you.
+Photographs, artwork, fashion editorials, written works, designs, and other materials published by 17:23 MAG may also remain the intellectual property of their respective photographers, authors, artists, designers, contributors, licensors, or other rights holders.
+You may not remove, conceal, modify, or alter any copyright notice, credit, trademark, watermark, attribution, or other proprietary notice appearing on or in connection with the Website or Content.
+Nothing in these Terms grants you any license or right to use the intellectual property of 17:23 MAG or any contributor or third party except as expressly stated in these Terms or otherwise agreed in writing.
+Unauthorized use of Content may result in restriction of access to the Website and may expose the responsible person or entity to legal action.
+# 5. Editorial Content
+17:23 MAG is an independent editorial publication. Editorial decisions, including decisions concerning selection, acceptance, rejection, placement, issue assignment, publication format, presentation, sequencing, headlines, titles, captions, layout, and scheduling, are made at our editorial discretion, subject to any specific written agreement that provides otherwise.
+Publication on the Website, in print, on social media, or through another 17:23 MAG channel does not constitute an endorsement, certification, guarantee, or professional recommendation of any person, brand, product, service, opinion, or claim appearing in the relevant Content.
+Editorial Content may include creative, artistic, cultural, informational, or opinion-based material. Views expressed by contributors, interview subjects, or other third parties are their own and do not necessarily represent the views of 17:23 MAG.
+We make reasonable efforts to maintain the quality of our editorial Content, but we do not guarantee that all Content will always be complete, accurate, current, error-free, or suitable for any particular purpose.
+We reserve the right to correct, update, edit, remove, replace, reorganize, or discontinue Content where reasonably appropriate, subject to any contractual obligations that may apply.
+# 6. Submissions and Submitted Materials
+Editorial submissions, commercial submissions, and other materials may be accepted through third-party submission platforms or through other channels designated by 17:23 MAG.
+Any submission may be subject to additional submission guidelines, licensing terms, fees, deadlines, platform rules, acceptance conditions, or other terms communicated at the time of submission. Those additional terms apply in addition to these Terms.
+By submitting or providing photographs, text, artwork, credits, names, social media handles, biographies, interviews, press materials, or other material for potential publication, you represent and warrant that:
+- you are authorized to provide the material to 17:23 MAG;
+- you have obtained all rights, permissions, releases, and consents reasonably necessary for the intended submission and publication;
+- publication and use of the submitted material as authorized will not knowingly infringe the copyright, trademark, privacy, publicity, contractual, confidentiality, or other rights of any third party; and
+- information and credits supplied by you are accurate to the best of your knowledge.
+Unless otherwise agreed in writing, submitting material does not guarantee acceptance, publication, placement, a particular issue, publication date, social media feature, cover placement, or any other specific editorial outcome.
+Where a submission is accepted, the rights granted to 17:23 MAG in relation to the submitted material will be governed by the applicable submission terms, platform terms, acceptance terms, license, agreement, or other conditions communicated in connection with that submission.
+Ownership of submitted material does not transfer to 17:23 MAG merely because it is submitted, unless expressly agreed otherwise.
+You are responsible for retaining your own copies of submitted materials.
+# 7. Competitions, Promotions and Special Opportunities
+From time to time, 17:23 MAG may offer competitions, cover opportunities, promotions, special submission opportunities, limited offers, or other initiatives.
+Such activities may be subject to additional eligibility requirements, deadlines, fees, selection criteria, promotional terms, or separate terms and conditions.
+Where separate or additional terms are provided for a particular competition, promotion, offer, or opportunity, those terms will apply to that activity in addition to these Terms.
+Participation in a competition, promotion, or special opportunity does not guarantee selection, publication, cover placement, promotion, or any other result unless expressly stated in the applicable terms.
+# 8. Commercial Content, Partnerships and Advertising
+The Website and 17:23 MAG publications may contain advertising, sponsored content, advertorials, partnerships, promotional features, affiliate links, brand collaborations, or other commercial material.
+Where appropriate or required by applicable law or editorial practice, commercial relationships may be identified through labels or other disclosures.
+The presence of advertising, sponsored material, a partnership, or a link to a third-party product or service does not constitute a guarantee by 17:23 MAG regarding that third party, its products, services, claims, performance, availability, or business practices.
+Any commercial arrangement entered into directly with 17:23 MAG may also be subject to separate written terms, proposals, invoices, insertion orders, agreements, or other conditions.
+# 9. Print Purchases, Paid Services and Third-Party Transactions
+Certain products or services associated with 17:23 MAG, including print editions, submissions, fulfillment, or other publishing-related services, may be offered, sold, processed, or fulfilled through third-party platforms.
+When you purchase a product, make a submission, make a payment, or otherwise enter into a transaction through a third-party platform, you may also be subject to that platform’s terms, privacy policy, payment terms, refund rules, shipping policies, and other conditions.
+Unless expressly stated otherwise, 17:23 MAG does not directly process or store full payment card information submitted through third-party payment platforms.
+Where a third party is responsible for payment processing, printing, shipping, fulfillment, platform operation, or another aspect of a transaction, that third party may be independently responsible for those services.
+To the extent permitted by applicable law, 17:23 MAG is not responsible for delays, payment-processing errors, shipping issues, customs charges, delivery failures, platform outages, or other acts or omissions that are solely within the control of an independent third-party provider.
+Nothing in this section excludes any rights you may have under mandatory consumer protection law.
+# 10. Third-Party Links and Services
+The Website may contain links to or integrations with third-party websites, platforms, social media services, submission services, printing and fulfillment services, advertisers, partners, and other external services.
+17:23 MAG does not control third-party services and is not responsible for their availability, security, content, functionality, privacy practices, terms, products, services, or conduct.
+Your use of third-party services is at your discretion and may be subject to separate terms and policies imposed by the relevant third party.
+A link, reference, integration, or other connection to a third party does not necessarily imply endorsement, sponsorship, approval, or affiliation by 17:23 MAG.
+# 11. Linking to 17:23 MAG
+You may link to publicly accessible pages of the Website in a fair and lawful manner, provided that the link does not damage our reputation or falsely suggest an association, approval, endorsement, partnership, or sponsorship by 17:23 MAG.
+Without our prior written permission, you may not:
+- frame the Website or Content within another website or service;
+- reproduce substantial portions of the Website or Content;
+- create a website, database, feed, product, or service that substitutes for the Website;
+- use our trademarks, logos, magazine covers, or other proprietary materials in a manner that suggests affiliation or endorsement; or
+- link to the Website from content or services that unlawfully infringe the rights of 17:23 MAG or others.
+We reserve the right to request removal of a link or use that violates these Terms or otherwise infringes our rights.
+# 12. Copyright and Intellectual Property Complaints
+17:23 MAG respects the intellectual property rights of others.
+If you believe that Content available on the Website infringes your copyright or other intellectual property rights, you may contact us using the information provided in the “Contact Us” section below.
+Your notice should include sufficient information for us to identify and evaluate the complaint, including, where applicable:
+- identification of the work or right you believe has been infringed;
+- identification and location of the material you believe is infringing;
+- your name and contact information;
+- an explanation of the basis for your claim;
+- confirmation that you are the rights holder or are authorized to act on behalf of the rights holder; and
+- any other information reasonably necessary for us to investigate the complaint.
+We may request additional information where reasonably necessary to evaluate a complaint.
+Where appropriate, we may remove, disable access to, correct, or otherwise address material that we reasonably determine may infringe third-party rights.
+Submitting a knowingly false or misleading intellectual property complaint may expose the submitting party to liability under applicable law.
+# 13. Disclaimer of Warranties
+To the maximum extent permitted by applicable law, the Website and Content are provided on an “as is” and “as available” basis.
+17:23 MAG does not warrant or guarantee that the Website or Content will always be available, uninterrupted, secure, complete, accurate, current, error-free, or free from viruses, malware, or other harmful components.
+We do not guarantee that defects or errors will always be corrected or that the Website will operate on every device, browser, network, or in every geographic location.
+You are responsible for evaluating the suitability of Content and services available through the Website for your own purposes.
+Nothing in these Terms excludes warranties or rights that cannot lawfully be excluded under applicable law.
+# 14. Limitation of Liability
+To the maximum extent permitted by applicable law, 17:23 MAG and its owners, operators, editors, employees, contractors, representatives, licensors, and service providers will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages arising out of or relating to:
+- your access to, use of, or inability to use the Website;
+- reliance on Content available through the Website;
+- interruption, suspension, modification, or discontinuation of the Website;
+- unauthorized access to or alteration of transmissions or data;
+- third-party websites, platforms, products, services, or transactions;
+- technical failures, errors, malware, or security incidents outside our reasonable control; or
+- any other matter relating to the Website or Content.
+Where liability cannot lawfully be excluded, our liability will be limited to the maximum extent permitted by applicable law.
+Nothing in these Terms excludes or limits liability where such exclusion or limitation is prohibited by applicable law, including liability arising from fraud or other liability that cannot legally be excluded.
+# 15. Indemnification
+To the extent permitted by applicable law, you agree to indemnify and hold harmless 17:23 MAG and its owners, operators, editors, employees, contractors, representatives, licensors, and service providers from claims, liabilities, losses, damages, costs, and reasonable legal expenses arising out of or relating to:
+- your material breach of these Terms;
+- your unlawful or unauthorized use of the Website or Content;
+- material you submit or provide to 17:23 MAG where you did not have the necessary rights, permissions, or authority;
+- your infringement or violation of another person’s intellectual property, privacy, publicity, contractual, or other legal rights; or
+- fraud, intentional misconduct, or unlawful activity carried out by you in connection with the Website or services.
+This section applies only to the extent permitted by applicable law.
+# 16. Suspension, Restriction and Changes to the Website
+We may modify, update, suspend, restrict, withdraw, or discontinue all or part of the Website, Content, features, or services where reasonably necessary, including for editorial, operational, security, legal, technical, or business reasons.
+We do not guarantee that any particular Content, feature, issue, archive, page, or service will remain available indefinitely.
+We may restrict or block access to the Website where we reasonably believe a user is violating these Terms, infringing our rights or the rights of others, attempting unauthorized access, interfering with the operation of the Website, or engaging in unlawful or abusive activity.
+Where reasonably practicable and appropriate, we may provide notice of material changes to the Website, but we are not obligated to provide advance notice of every modification, interruption, or discontinuation.
+# 17. Compliance With Applicable Law
+You are responsible for using the Website in compliance with laws and regulations applicable to you.
+The Website may be accessible internationally. Availability of the Website in a particular country or territory does not constitute a representation that every aspect of the Website, Content, service, promotion, or third-party offering is lawful, appropriate, or available in that jurisdiction.
+Nothing in these Terms is intended to restrict rights that cannot lawfully be restricted under applicable consumer, privacy, intellectual property, or other mandatory laws.
+# 18. Governing Law and Dispute Resolution
+These Terms and any dispute arising out of or relating to them, the Website, or your use of the Website will be governed by the laws applicable to 17:23 MAG, without prejudice to any mandatory rights or protections that may apply to you under the laws of your country of residence.
+Before commencing formal legal proceedings, you and 17:23 MAG are encouraged, where appropriate, to make a reasonable good-faith effort to resolve the dispute directly.
+Nothing in these Terms prevents either party from seeking urgent injunctive or other equitable relief where reasonably necessary to protect intellectual property, confidential information, security, or other legal rights.
+The competent courts and specific governing jurisdiction applicable to these Terms will be determined in accordance with the legal status and place of establishment of the entity operating 17:23 MAG and any mandatory law that applies.
+# 19. Severability and No Waiver
+If any provision of these Terms is found by a court or other competent authority to be invalid, unlawful, or unenforceable, that provision will be interpreted or limited to the minimum extent necessary and, where appropriate, severed from these Terms.
+The remaining provisions will continue in full force and effect.
+If we do not immediately enforce a provision of these Terms or exercise a right available to us, this does not constitute a waiver of that provision or right.
+# 20. Entire Agreement and Additional Terms
+These Terms, together with our Privacy Policy, Cookie Policy, and any additional terms expressly applicable to a particular service, submission, promotion, transaction, or commercial arrangement, constitute the terms governing your use of the Website and the relevant 17:23 MAG services.
+Where specific additional terms apply to a particular service or transaction and conflict with these general Terms, the specific terms will apply to that service or transaction to the extent of the conflict.
+Nothing in these Terms creates a partnership, joint venture, employment, agency, franchise, or other similar relationship between you and 17:23 MAG merely because you access or use the Website.
+# 21. Contact Us
+If you have questions about these Terms, wish to report suspected misuse of the Website or Content, or wish to submit an intellectual property complaint, you may contact us at:
+17:23 MAG
+Email: [CONTACT EMAIL]

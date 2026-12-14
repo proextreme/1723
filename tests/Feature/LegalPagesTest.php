@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Filament\Resources\LegalPages\Pages\EditLegalPage;
 use App\Models\LegalPage;
 use App\Models\User;
+use Database\Seeders\LegalPageSeeder;
 use Illuminate\Foundation\Testing\LazilyRefreshDatabase;
 use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -36,6 +37,18 @@ class LegalPagesTest extends TestCase
             ->assertOk()
             ->assertSee($heading, false)
             ->assertSee('Body copy.', false);
+    }
+
+    public function test_the_pages_ship_with_their_copy_and_seeding_never_overwrites_edits(): void
+    {
+        $this->assertStringContainsString('1. About These Terms', LegalPage::query()->where('slug', 'terms')->value('body_html'));
+        $this->assertStringContainsString('4.1. Session Cookies', LegalPage::query()->where('slug', 'cookie-policy')->value('body_html'));
+        $this->assertStringContainsString('Privacy Overview', LegalPage::query()->where('slug', 'privacy-policy')->value('body_html'));
+
+        LegalPage::query()->where('slug', 'terms')->update(['body_html' => '<p>Edited in admin</p>']);
+        $this->seed(LegalPageSeeder::class);
+
+        $this->assertSame('<p>Edited in admin</p>', LegalPage::query()->where('slug', 'terms')->value('body_html'));
     }
 
     public function test_body_html_is_sanitized(): void

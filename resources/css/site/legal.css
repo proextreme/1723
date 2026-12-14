@@ -1,43 +1,59 @@
 /* ---------------------------------------------------------------------------
  * Legal text pages (Privacy Policy, Cookie Policy, Terms & Conditions).
- * Heading: Inter Bold 95px / 0.9 / -4%; body: 18px / 1.1; subheads: 24px caps.
+ * Mobile: heading 34px, body 14px / 1.2, section heads 20px.
+ * Desktop (Figma 1920): heading 95px / 0.9 at x=391, body 18px / 1.1 in a
+ * 1137px column, section heads 24px.
  * ------------------------------------------------------------------------- */
 
 .legal {
-    padding-top: 40px;
-    padding-bottom: 80px;
+    padding-top: 85px;
+    padding-bottom: 28px;
 }
 
 .legal__title {
-    margin: 0 0 40px;
-    font-size: clamp(2rem, 9.4vw, 5.9375rem);
+    margin: 0;
+    font-size: 34px;
     line-height: 0.9;
     letter-spacing: -0.04em;
     text-transform: uppercase;
     overflow-wrap: anywhere;
 }
 
-.legal__body {
-    max-width: 1137px;
-    font-size: 18px;
+.legal__updated {
+    margin: 5px 0 0;
+    font-size: 14px;
     font-weight: 400;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+.legal__body {
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
     overflow-wrap: break-word;
 }
 
 .legal__body p {
-    margin: 0 0 10px;
+    margin: 0 0 5px;
 }
 
-.legal__body h2,
-.legal__body h3 {
-    margin: 28px 0 18px;
-    font-size: 24px;
+.legal__body h2 {
+    margin: 27px 0 10px;
+    font-size: 20px;
     font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
     text-transform: uppercase;
+}
+
+.legal__body h3 {
+    margin: 22px 0 2px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
 }
 
 .legal__body h2:first-child,
@@ -47,7 +63,7 @@
 
 .legal__body ul,
 .legal__body ol {
-    margin: 0 0 10px;
+    margin: 0 0 5px;
     padding-left: 1.4em;
 }
 
@@ -63,20 +79,66 @@
     text-decoration: underline;
 }
 
+/* Privacy Policy opens with three title-case blocks before the numbered sections. */
+.legal--privacy-policy .legal__body h2:nth-of-type(-n + 3) {
+    margin-bottom: 2px;
+    text-transform: none;
+}
+
 @media (min-width: 768px) {
+    /* The header is 100px tall in the 1920 frame; the title sits 83px under it. */
     .legal {
-        padding-top: 64px;
-        padding-bottom: 140px;
+        padding: 183px 0 73px;
+    }
+
+    .legal__title,
+    .legal__updated,
+    .legal__body {
+        margin-left: 20.365vw;
     }
 
     .legal__title {
-        margin-bottom: 120px;
-        font-size: clamp(3rem, 4.95vw, 5.9375rem);
-        white-space: nowrap;
+        font-size: clamp(2.375rem, 4.95vw, 5.9375rem);
     }
 
-    /* Figma: text column starts at x=391 of a 1920 frame. */
+    .legal__updated {
+        margin-top: 6px;
+        font-size: 18px;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+    }
+
     .legal__body {
-        margin-left: 20.4vw;
+        max-width: 1137px;
+        margin-top: 57px;
+        font-size: 18px;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+    }
+
+    .legal__body p {
+        margin-bottom: 10px;
+    }
+
+    .legal__body h2 {
+        margin: 40px 0 18px;
+        font-size: 24px;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+    }
+
+    .legal__body h3 {
+        margin: 30px 0 2px;
+        font-size: 18px;
+        line-height: 1.1;
+    }
+
+    .legal__body ul,
+    .legal__body ol {
+        margin-bottom: 10px;
+    }
+
+    .legal--privacy-policy .legal__body h2:nth-of-type(-n + 3) {
+        font-size: 24px;
     }
 }

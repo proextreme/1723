@@ -1,3 +1,5 @@
+@props(['dark' => false])
+
 @php
     $nav = [
         ['label' => 'Home', 'route' => 'home'],
@@ -8,7 +10,7 @@
     ];
 @endphp
 
-<header class="site-header">
+<header @class(['site-header', 'site-header--dark' => $dark])>
     <div class="site-header__bar">
         <a href="{{ route('home') }}" class="site-header__logo" aria-label="17:23 MAG — home">
             <x-logo />

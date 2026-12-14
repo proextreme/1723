@@ -1,0 +1,100 @@
+# 1. Introduction
+This Cookie Policy explains how 17:23 MAG (“17:23 MAG,” “we,” “us,” or “our”) uses cookies and similar technologies on our website (the “Website”), why these technologies may be used, and how visitors can manage their preferences.
+This Cookie Policy should be read together with our Privacy Policy, which provides further information about how we collect, use, protect, and process personal information.
+# 2. What Are Cookies and Similar Technologies?
+Cookies are small text files that websites may store on your computer, smartphone, tablet, or other device when you visit them. They allow websites to remember certain information about your visit and support functions such as security, navigation, and user preferences.
+Similar technologies may include pixels, tags, scripts, local storage, and other tools that collect or store information about how visitors interact with a website.
+Depending on the technology involved, information collected may include your IP address, browser type, operating system, device information, pages visited, approximate location derived from your IP address, and interactions with website content.
+Some of this information may constitute personal information under applicable data protection laws.
+# 3. Why Cookies May Be Used
+17:23 MAG may use cookies and similar technologies for the following purposes, depending on the features and services enabled on the Website:
+- To support the operation, functionality, and security of the Website.
+- To remember applicable privacy preferences and website settings.
+- To understand how visitors navigate and interact with our editorial content.
+- To measure website traffic and identify opportunities to improve performance and usability.
+- To support optional features or content provided by third-party services.
+- To evaluate the effectiveness of promotional activities, where relevant technologies have been implemented.
+We use non-essential cookies and similar technologies only where permitted by applicable law and, where required, after obtaining your consent.
+# 4. Types of Cookies
+Cookies may be classified according to their duration, the party responsible for setting them, and their purpose.
+## 4.1. Session Cookies
+Session cookies are temporary and generally expire when you close your browser or end your browsing session.
+They may be used to support navigation, maintain temporary settings, and enable essential website functions.
+## 4.2. Persistent Cookies
+Persistent cookies remain on your device for a defined period or until you delete them.
+They may be used to remember preferences between visits or support other permitted website functions.
+Their retention periods depend on the particular cookie and its purpose.
+## 4.3. First-Party Cookies
+First-party cookies are set by the domain you are visiting. They may support essential website functionality or other features operated directly through the Website.
+## 4.4. Third-Party Cookies
+Third-party cookies are set by domains or service providers other than the Website's primary domain.
+Depending on the services integrated into the Website, these technologies may be associated with analytics, embedded content, social media features, or other third-party functionality.
+Third-party providers may process information according to their own privacy and cookie policies, subject to applicable legal requirements.
+# 5. Categories of Cookies
+## 5.1. Strictly Necessary Cookies
+Strictly necessary cookies support functions essential to the operation, security, and proper functioning of the Website.
+These may include technologies used to maintain security, prevent technical errors, or remember your cookie consent preferences.
+Where permitted by applicable law, strictly necessary cookies may be used without obtaining separate consent.
+Disabling these technologies through your browser may affect the availability or functionality of certain parts of the Website.
+## 5.2. Performance and Analytics Cookies
+Performance and analytics cookies help website operators understand how visitors use a website.
+If enabled on the 17:23 MAG Website, these technologies may help us understand which pages are visited, how visitors navigate between pages, and whether technical or usability improvements are needed.
+Information may be collected and presented in aggregated reports, although the underlying data may include online identifiers or other personal information.
+Where required by applicable law, these technologies will be activated only after you provide consent.
+## 5.3. Functional Cookies
+Functional cookies support additional features and preferences that are not strictly necessary for the Website to operate.
+If such features are enabled, these cookies may help remember certain choices or support content and services provided through website integrations.
+Declining functional cookies may limit the availability of particular optional features.
+## 5.4. Advertising and Targeting Cookies
+Advertising and targeting cookies may be used to measure promotional campaigns, understand interactions with advertisements, or support interest-based advertising.
+If 17:23 MAG implements these technologies, they may involve third-party advertising or social media platforms.
+Where required by applicable law, advertising and targeting cookies will not be activated unless you have provided the necessary consent.
+Declining these cookies does not necessarily prevent you from seeing advertisements. It generally limits advertising based on tracking technologies that require your consent.
+The inclusion of this category does not mean that interest-based advertising technologies are currently active on the Website.
+## 5.5. Social Media and Embedded Content Technologies
+The Website may contain links to external platforms or incorporate content supplied by third parties.
+Where third-party content is embedded directly into the Website, the relevant provider may use cookies or similar technologies to enable the content or collect information about interactions with it.
+Such technologies will be subject to applicable consent requirements.
+Following a standard link to another website may also result in that website using its own cookies once you visit it.
+# 6. Cookies Used by Third-Party Services
+17:23 MAG works with external platforms to support certain editorial and commercial activities.
+For example, submissions may be directed to Kavyar, while print publications and related purchases may be accessed through MagCloud.
+When you leave the 17:23 MAG Website and visit these external platforms, their own privacy and cookie policies apply.
+A link to an external service does not, by itself, mean that the service places cookies on the 17:23 MAG Website.
+Other third-party services may be integrated into the Website from time to time. Where such integrations use cookies or similar technologies, we will provide relevant information and obtain consent when required.
+# 7. Cookie Consent and Preferences
+Where non-essential cookies or similar tracking technologies are used, 17:23 MAG will provide appropriate information and consent choices in accordance with applicable law.
+Depending on the technologies implemented and your location, these choices may include accepting, rejecting, or selecting categories of non-essential cookies.
+Where consent is legally required, non-essential technologies will not be activated before the necessary consent has been obtained.
+You may withdraw or modify your consent through the cookie preference controls made available on the Website, where applicable.
+Withdrawing consent does not affect the lawfulness of processing carried out before withdrawal.
+Strictly necessary cookies may continue to operate where permitted by law.
+# 8. Managing Cookies Through Your Browser
+Most internet browsers allow you to view, block, or delete cookies through their settings.
+You can generally find these controls in your browser's privacy, security, or preferences menu.
+Information about managing cookies is available from the following browser providers:
+- [Google Chrome](https://support.google.com/chrome/)
+- [Mozilla Firefox](https://support.mozilla.org/)
+- [Microsoft Edge](https://support.microsoft.com/microsoft-edge)
+- [Apple Safari](https://support.apple.com/safari)
+Please note that blocking or deleting cookies may affect the functionality of some websites.
+Browser controls may not address every form of tracking technology, and deleting cookies may also remove previously saved consent preferences.
+# 9. Cookie Duration and Retention
+The length of time a cookie remains on your device depends on its purpose and configuration.
+Session cookies generally expire when your browsing session ends. Persistent cookies remain until their configured expiration date or until they are deleted.
+Where cookies or similar technologies are used on the Website, information about their purposes, providers, and applicable retention periods will be made available through our cookie information or preference controls, as appropriate.
+Personal information collected through these technologies is handled in accordance with our Privacy Policy and applicable data protection laws.
+# 10. Your Privacy Rights
+Depending on your location and applicable law, you may have rights relating to personal information collected through cookies and similar technologies.
+These may include rights to access, correct, delete, or restrict certain processing of personal information, as well as rights to withdraw consent or object to particular uses.
+Certain jurisdictions may also provide rights to opt out of the sale or sharing of personal information, including some disclosures involving online tracking technologies.
+For further information about these rights and how to exercise them, please refer to our Privacy Policy.
+# 11. Changes to This Cookie Policy
+17:23 MAG may update this Cookie Policy to reflect changes in our Website, the technologies we use, our practices, or applicable legal requirements.
+When changes are made, we will update the “Last Updated” date at the beginning of this document.
+Where required by applicable law, we will provide additional notice or request renewed consent before implementing relevant changes.
+# 12. Contact Us
+If you have questions about this Cookie Policy, the technologies used on the Website, or your privacy preferences, please contact us at:
+17:23 MAG
+Email: [CONTACT EMAIL]
+For further information about how we process personal information, please review our Privacy Policy.

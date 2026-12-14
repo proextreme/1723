@@ -1,6 +1,7 @@
 @props([
     'title' => null,
     'description' => null,
+    'darkHeader' => false,
 ])
 
 @php
@@ -28,7 +29,7 @@
 <body>
     <a href="#main" class="skip-link">Skip to content</a>
 
-    <x-site-header />
+    <x-site-header :dark="$darkHeader" />
 
     <main id="main">
         {{ $slot }}

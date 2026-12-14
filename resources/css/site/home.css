@@ -403,6 +403,10 @@ section.beseen h2 span {
     letter-spacing: -0.04em;
 }
 
+.newsletter__line {
+    display: block;
+}
+
 .newsletter__form {
     display: flex;
     flex-direction: column;

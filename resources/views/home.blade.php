@@ -161,7 +161,11 @@
     {{-- 6 — Newsletter --}}
     <section class="section newsletter">
         <h2 class="t-section">{{ $home->text('newsletter_heading') }}</h2>
-        <p class="newsletter__body">{{ $home->text('newsletter_body') }}</p>
+        <p class="newsletter__body">
+            @foreach (preg_split('/(?<=[.!?])\s+/', trim($home->text('newsletter_body')), -1, PREG_SPLIT_NO_EMPTY) as $sentence)
+                <span class="newsletter__line">{{ $sentence }}</span>
+            @endforeach
+        </p>
 
         <form class="newsletter__form" method="POST" action="{{ route('newsletter.store') }}">
             @csrf

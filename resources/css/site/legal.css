@@ -1,0 +1,82 @@
+/* ---------------------------------------------------------------------------
+ * Legal text pages (Privacy Policy, Cookie Policy, Terms & Conditions).
+ * Heading: Inter Bold 95px / 0.9 / -4%; body: 18px / 1.1; subheads: 24px caps.
+ * ------------------------------------------------------------------------- */
+
+.legal {
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.legal__title {
+    margin: 0 0 40px;
+    font-size: clamp(2rem, 9.4vw, 5.9375rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.legal__body {
+    max-width: 1137px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    overflow-wrap: break-word;
+}
+
+.legal__body p {
+    margin: 0 0 10px;
+}
+
+.legal__body h2,
+.legal__body h3 {
+    margin: 28px 0 18px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.legal__body h2:first-child,
+.legal__body h3:first-child {
+    margin-top: 0;
+}
+
+.legal__body ul,
+.legal__body ol {
+    margin: 0 0 10px;
+    padding-left: 1.4em;
+}
+
+.legal__body ul {
+    list-style: disc;
+}
+
+.legal__body ol {
+    list-style: decimal;
+}
+
+.legal__body a {
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+    .legal {
+        padding-top: 64px;
+        padding-bottom: 140px;
+    }
+
+    .legal__title {
+        margin-bottom: 120px;
+        font-size: clamp(3rem, 4.95vw, 5.9375rem);
+        white-space: nowrap;
+    }
+
+    /* Figma: text column starts at x=391 of a 1920 frame. */
+    .legal__body {
+        margin-left: 20.4vw;
+    }
+}

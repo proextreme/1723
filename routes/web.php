@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\LegalPageController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', HomeController::class)->name('home');
@@ -12,9 +13,9 @@ Route::view('/print', 'placeholder', ['heading' => 'Print'])->name('print');
 Route::view('/submit', 'placeholder', ['heading' => 'Submit'])->name('submit');
 Route::view('/partnerships', 'placeholder', ['heading' => 'Partnerships'])->name('partnerships');
 
-Route::view('/privacy-policy', 'placeholder', ['heading' => 'Privacy Policy'])->name('legal.privacy');
-Route::view('/cookie-policy', 'placeholder', ['heading' => 'Cookie Policy'])->name('legal.cookies');
-Route::view('/terms', 'placeholder', ['heading' => 'Terms & Conditions'])->name('legal.terms');
+Route::get('/privacy-policy', LegalPageController::class)->defaults('slug', 'privacy-policy')->name('legal.privacy');
+Route::get('/cookie-policy', LegalPageController::class)->defaults('slug', 'cookie-policy')->name('legal.cookies');
+Route::get('/terms', LegalPageController::class)->defaults('slug', 'terms')->name('legal.terms');
 Route::view('/faq', 'placeholder', ['heading' => 'FAQ'])->name('faq');
 
 Route::post('/newsletter', function () {

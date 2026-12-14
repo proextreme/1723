@@ -122,25 +122,57 @@
     }
 }
 
+/* Desktop: Figma 1920 footer (70px top, 20px bottom, 24px links, 57px tagline). */
 @media (min-width: 768px) {
     .site-footer {
-        padding: 80px 40px 24px;
+        padding: 70px 20px 20px;
+    }
+
+    .site-footer__inner {
+        gap: 46px;
+        max-width: none;
+    }
+
+    .site-footer__brand {
+        gap: 40px;
     }
 
     .site-footer__mark {
-        height: 160px;
+        width: 1194px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1194 / 272;
     }
 
     .site-footer__tagline {
-        font-size: 37px;
+        font-size: clamp(1.5rem, 2.97vw, 3.5625rem);
         line-height: 0.85;
-        max-width: 55%;
+        letter-spacing: -0.04em;
+        max-width: none;
     }
 
     .site-footer__cols {
-        flex-flow: wrap;
+        flex-flow: row nowrap;
         align-items: center;
-        justify-content: space-between;
-        font-size: 20px;
+        justify-content: center;
+        gap: 100px;
+        font-size: clamp(1rem, 1.25vw, 1.5rem);
+        line-height: 0.85;
+        letter-spacing: -0.04em;
+        white-space: nowrap;
+    }
+
+    .site-footer__cols nav,
+    .site-footer__cols div {
+        flex-wrap: nowrap;
+        gap: 30px;
+    }
+
+    .site-footer__copy {
+        margin-top: -14px;
+        font-size: 18px;
+        line-height: 0.85;
+        letter-spacing: -0.04em;
+        font-weight: 400;
     }
 }

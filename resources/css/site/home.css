@@ -411,7 +411,7 @@ section.beseen h2 span {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    column-gap: 0.9em;
+    column-gap: 0.7em;
 }
 
 .newsletter__form {

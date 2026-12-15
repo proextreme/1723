@@ -680,7 +680,7 @@ section.beseen h2 span {
 
     .statement__body {
         margin-top: 24px;
-        text-transform: none;
+        text-transform: uppercase;
     }
 
     .statement__grid {

@@ -23,3 +23,11 @@ Route::post('/newsletter', function () {
     // Wired to the NewsletterSubscriber boundary in a later slice.
     return back()->with('newsletter_status', 'Thanks — we will be in touch.');
 })->middleware('throttle:6,1')->name('newsletter.store');
+
+Route::get('/robots.txt', function () {
+    $body = config('seo.allow_indexing')
+        ? "User-agent: *\nDisallow:\n"
+        : "User-agent: *\nDisallow: /\n";
+
+    return response($body, 200, ['Content-Type' => 'text/plain']);
+})->name('robots');

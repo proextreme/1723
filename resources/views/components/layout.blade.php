@@ -16,6 +16,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>{{ $pageTitle }}</title>
+    @unless (config('seo.allow_indexing'))
+        <meta name="robots" content="noindex, nofollow, noarchive">
+    @endunless
     <meta name="description" content="{{ $pageDescription }}">
     <link rel="canonical" href="{{ url()->current() }}">
 
